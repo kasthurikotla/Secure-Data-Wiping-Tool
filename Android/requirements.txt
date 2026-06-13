@@ -1,0 +1,8 @@
+appdirs
+packaging
+jinja2
+colorama
+sh
+toml
+build
+setuptools
